@@ -1,0 +1,7 @@
+f=open("punee.txt","r")
+d=f.read()
+g=d.title()
+f.close()
+f=open("punee.txt","w")
+f.write(g)
+f.close()
